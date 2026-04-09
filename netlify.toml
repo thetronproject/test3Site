@@ -1,0 +1,12 @@
+# netlify.toml — test3 site
+# Deploys only the static frontend to Netlify.
+# The PHP backend must be hosted separately (e.g. shared hosting / VPS).
+
+[build]
+  publish = "frontend"
+
+# Redirect all routes to index.html for Vue client-side routing
+[[redirects]]
+  from   = "/*"
+  to     = "/index.html"
+  status = 200

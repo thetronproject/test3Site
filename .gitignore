@@ -1,0 +1,29 @@
+# SQLite database files
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# PHP environment / config files
+*.env
+.env.*
+config.local.php
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# PHP logs and caches
+*.log
+/logs/
+
+# Dependency directories (not used in this project, but just in case)
+/vendor/
+/node_modules/

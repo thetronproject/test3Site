@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>test3 site</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Vue 3 via CDN — no build step required -->
+  <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>{{ title }}</h1>
+      <p>{{ subtitle }}</p>
+    </header>
+
+    <main>
+      <section class="status">
+        <h2>API Status</h2>
+        <p v-if="loading">Loading...</p>
+        <p v-else-if="error" class="error">{{ error }}</p>
+        <p v-else class="success">{{ apiMessage }}</p>
+      </section>
+
+      <section class="items">
+        <h2>Items</h2>
+        <ul v-if="items.length">
+          <li v-for="item in items" :key="item.id">
+            <strong>{{ item.name }}</strong> — {{ item.description }}
+          </li>
+        </ul>
+        <p v-else>No items found.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>test3 site &copy; 2026</p>
+    </footer>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
